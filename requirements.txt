@@ -1,0 +1,2 @@
+sentry-sdk
+google-genai>=1.29.0
